@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8e6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #444, #666);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Home */
+.home {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.home img {
+    width: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Menu */
+.menu-heading {
+    text-align: center;
+    font-size: 32px;
+    margin: 20px 0;
+    color: #2f6b2f;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    background-color: white;
+}
+
+.menu-column {
+    width: 45%;
+}
+
+.menu-column h3 {
+    color: #2f6b2f;
+    border-bottom: 2px solid #2f6b2f;
+}
+
+.menu-column p {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dotted #aaa;
+    padding: 6px 0;
+}
+
+.menu-column span {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.visit {
+    color: #2f6b2f;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
